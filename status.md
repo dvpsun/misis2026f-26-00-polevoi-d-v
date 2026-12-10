@@ -1,4 +1,4 @@
-STAMP: 20261210-101822
+STAMP: 20261210-143705
 OK: file codeforces.id is correct
 ERROR: file prj.codeforces/0276a.cpp is absent
 ERROR: file prj.codeforces/0978b.cpp is absent
@@ -19,6 +19,7 @@ ERROR: file prj.codeforces/1585a.cpp is absent
 ERROR: file prj.codeforces/1680b.cpp is absent
 ERROR: file prj.codeforces/1692c.cpp is absent
 ERROR: file prj.codeforces/1701a.cpp is absent
+ERROR: file .h. is absent
 ERROR: file prj.test/arrayd_test.cpp is absent
 ERROR: file prj.test/queuel_test.cpp is absent
 ERROR: file prj.test/stacka_test.cpp is absent
