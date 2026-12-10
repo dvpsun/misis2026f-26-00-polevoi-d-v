@@ -9,7 +9,7 @@
 
 class StackL final {
 public:
-  using T = std::uint8_t;
+  using T = std::uint64_t;
 public:
   StackL() = default;
 

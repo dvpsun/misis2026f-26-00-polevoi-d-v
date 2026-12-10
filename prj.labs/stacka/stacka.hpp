@@ -12,23 +12,23 @@ public:
   using T = std::int64_t;
 public:
   StackA() = default;
-  StackA(const StackA& src);
-  StackA(StackA&& src);
+  StackA(const StackA& src) = default;
+  StackA(StackA&& src) = default;
   ~StackA() = default;
-  StackA& operator=(const StackA& src);
-  StackA& operator=(StackA&& src);
+  StackA& operator=(const StackA& src) = default;
+  StackA& operator=(StackA&& src) = default;
 
-  [[nodiscard]] bool is_empty() const noexcept;
+  [[nodiscard]] bool is_empty() const noexcept { return false;  }
 
-  void pop() noexcept;
+  void pop() noexcept {}
 
-  void push(const T val);
+  void push(const T val) { }
   
-  [[nodiscard]] T& top() &;
+  [[nodiscard]] T& top() & { static T dummy; return dummy; }
 
-  [[nodiscard]] const T& top() const &;
+  [[nodiscard]] const T& top() const& { static T dummy; return dummy; }
 
-  void clear() noexcept;
+  void clear() noexcept {}
 
 private:
 };

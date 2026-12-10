@@ -1,3 +1,6 @@
+add_executable(arrayt_doctest arrayt_doctest.cpp) 
+target_link_libraries(arrayt_doctest arrayt)
+
 add_executable(complex_test complex_test.cpp)
 target_link_libraries(complex_test complex)
 
