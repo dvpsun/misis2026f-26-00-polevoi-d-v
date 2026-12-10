@@ -1,5 +1,5 @@
-STAMP: 20261126-091521
-OK: file codeforces.id is correct
+STAMP: 20261210-070614
+ERROR: codeforces id is wrong
 ERROR: file prj.codeforces/0276a.cpp is absent
 ERROR: file prj.codeforces/0978b.cpp is absent
 ERROR: file prj.codeforces/1872a.cpp is absent
@@ -20,10 +20,20 @@ ERROR: file prj.codeforces/1680b.cpp is absent
 ERROR: file prj.codeforces/1692c.cpp is absent
 ERROR: file prj.codeforces/1701a.cpp is absent
 ERROR: file prj.labs/stacka/CMakeLists.txt is absent
+ERROR: file prj.labs/queuel/CMakeLists.txt is absent
+ERROR: file prj.test/arrayd_test.cpp is absent
+ERROR: file prj.test/queuea_test.cpp is absent
+ERROR: file prj.test/queuel_test.cpp is absent
+ERROR: file prj.test/stacka_test.cpp is absent
+ERROR: file prj.test/stackl_test.cpp is absent
 OK: CMake generator successed
 OK: folder prj.codeforces structure is correct
-STATUS: lab complex - test-failed
-STATUS: lab complex_io - test-failed
-STATUS: lab rational - test-failed
-STATUS: lab rational_io - test-failed
-STATUS: lab queuea - test-ok
+ERROR: lab complex - test build failed
+ERROR: lab complex_io - test build failed
+ERROR: lab rational - test build failed
+ERROR: lab rational_io - test build failed
+ERROR: lab arrayd - test build failed
+ERROR: lab stackl - test build failed
+ERROR: lab stacka - test build failed
+ERROR: lab queuea - test build failed
+ERROR: lab queuea - test build failed
