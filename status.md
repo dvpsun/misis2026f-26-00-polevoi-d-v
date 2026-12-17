@@ -1,5 +1,5 @@
-STAMP: 20261217-075924
-OK: file codeforces.id is correct
+STAMP: 20261217-075941
+ERROR: codeforces id is wrong
 ERROR: file prj.codeforces/0276a.cpp is absent
 ERROR: file prj.codeforces/0978b.cpp is absent
 ERROR: file prj.codeforces/1872a.cpp is absent
