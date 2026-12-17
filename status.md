@@ -1,4 +1,4 @@
-STAMP: 20261217-080026
+STAMP: 20261217-081905
 OK: file codeforces.id is correct
 ERROR: file prj.codeforces/0276a.cpp is absent
 ERROR: file prj.codeforces/0978b.cpp is absent
@@ -31,7 +31,7 @@ STATUS: lab complex_m - test-ok
 STATUS: lab rational - test-failed
 STATUS: lab rational_io - test-failed
 STATUS: lab rational_m - test-ok
-STATUS: lab arrayd - test-failed
+STATUS: lab arrayd - test-ok
 STATUS: lab arrayt - test-ok
 STATUS: lab stackl - test-ok
 STATUS: lab stacka - test-failed
